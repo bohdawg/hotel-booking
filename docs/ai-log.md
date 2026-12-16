@@ -1,16 +1,12 @@
 # AI log
 
-One short entry per lab — a few honest lines are enough.
-If you did not use AI in a lab, write one line instead: "Lab 2 — AI not used."
-Never give an AI tool passwords, keys or other people's personal data.
-
-## Lab 1 — TODO: date
+## Lab 1 — 16.12.2026
 
 | | |
 |---|---|
-| **Tool** | _TODO: e.g. Claude, ChatGPT, Gemini, Copilot_ |
-| **What I asked** | _TODO: which files you gave it, and the prompt or a summary of it. Your own version was committed first._ |
-| **What I accepted** | _TODO: which findings, and how you checked them — e.g. against the checklist of the lab, or by rendering the diagram again_ |
-| **What I rejected, and why** | _TODO: at least one thing — an answer of an AI is a suggestion, not a fact_ |
+| **Tool** |  Claude|
+| **What I asked** |  To correct grammatical errors, look for pitfalls, correct the main success scenerio.|
+| **What I accepted** |  Grammar corrections and other obvious errors and inconsistencies.|
+| **What I rejected, and why** |  To reduce system description, as it is brief enough. To merge 7th and 8th step of the main success scenerio, as it breaks the rule "one line per actor". |
 
-<!-- Copy the block above for Lab 2, Lab 3, Lab 4 and Lab 5. -->
+
