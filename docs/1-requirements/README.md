@@ -9,7 +9,7 @@ Source: [use-case-diagram.puml](use-case-diagram.puml)
 | Actor | Kind | What they want from the system |
 |---|---|---|
 | **Guest** | primary, a person | Make Reservation (find a free room for chosen dates and get a confirmed stay); Cancel Reservation (give up a stay before check-in). |
-| **Receptionist** | primary, a person | Check In Guest (admit an arriving guest and assign a room); Check Out Guest (close the stay and free the room). |
+| **Receptionist** | primary, a person | Check In Guest (admit an arriving guest); Check Out Guest (close the stay and free the room). |
 | **Payment Provider** | supporting, an external system | The system uses it to charge the guest's payment in Make Reservation; its answer (paid or declined) decides whether the reservation becomes Confirmed. |
 ## Use case specification: UC1 Make Reservation
 
