@@ -1,22 +1,22 @@
-@startuml use-case-diagram
+@startuml
 left to right direction
 skinparam packageStyle rectangle
 
-actor "Role One" as R1
-actor "Role Two" as R2
+actor "Guest" as G
+actor "Receptionist" as R
 
-rectangle "Name of Your System" {
-  usecase "Do Something" as UC1
-  usecase "Do Something Else" as UC2
-  usecase "Do a Third Thing" as UC3
-  usecase "Do a Fourth Thing" as UC4
+rectangle "Hotel booking" {
+  usecase "Make Reservation" as UC1
+  usecase "Cancel Reservation" as UC2
+  usecase "Check In Guest" as UC3
+  usecase "Check Out Guest" as UC4
 }
 
-actor "External\nSystem" as Ext <<system>>
+actor "Payment\nProvider" as P <<system>>
 
-R1 -- UC1
-R1 -- UC2
-R2 -- UC3
-R2 -- UC4
-UC2 -- Ext
+G -- UC1
+G -- UC2
+R -- UC3
+R -- UC4
+UC1 -- P
 @enduml

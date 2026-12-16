@@ -1,15 +1,13 @@
-# Name of Your System
+# Hotel booking
 
-_TODO: 3–5 sentences. What is the system? Who uses it? Which problem does it solve — how is this done today, and
-what goes wrong?_
-
+**Hotel booking** is a system for a small hotel. It tracks room availability, manages reservations, and handles guest check-ins and check-outs. Guests use it to search for rooms, make a reservation, and view or cancel it. Receptionists use it to create and change reservations, assign rooms, check guests in and out, and update room statuses. Today many small hotels still do this with spreadsheets and phone calls: the same room is sometimes reserved by two guests for the same dates, and guest details are often entered with typos. The system keeps room statuses and reservations in one shared place, so guests can reserve reliably and receptionists can run the front desk without conflicts.
 | | |
 |---|---|
 | **Author** | Леонідов Богдан, ІПЗ-32|
 | **Roles** | Guest, Receptionist|
-| **Main use case** | _TODO: the use case that you specify in Lab 1 and build in Lab 5_ |
-| **Entity with a life cycle** | Reservation |
-| **External system** | Payment provider|
+| **Main use case** | Make Reservation |
+| **Entity with a life cycle** | Reservation: Pending, Confirmed, CheckedIn, CheckedOut, Cancelled |
+| **External system** | Payment Provider|
 
 ## Labs
 
@@ -25,12 +23,9 @@ How AI was used: [docs/ai-log.md](docs/ai-log.md).
 
 ## Business rules
 
-The rules of your subject area that the system must keep, whoever uses it. Write two in Lab 1; add a row whenever
-you find another one (a guard or a time event of your state machine in Lab 3 is a business rule too).
+The rules of your subject area that the system must keep, whoever uses it.
 
 | # | Rule |
 |---|---|
-| BR-1 | _TODO: e.g. A student has at most one active application — one that is Submitted or Accepted._ |
-| BR-2 | _TODO_ |
-
-<!-- Everything marked TODO is yours to replace. When a lab is finished, no TODO is left on its page. -->
+| BR-1 | A room cannot have two active reservations (Pending, Confirmed or CheckedIn) for overlapping dates. |
+| BR-2 | A reservation can be cancelled only before check-in, that is, while it is Pending or Confirmed.|
