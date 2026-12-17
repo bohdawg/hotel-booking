@@ -30,3 +30,4 @@ The rules of your subject area that the system must keep, whoever uses it.
 | BR-1 | A room cannot have two active reservations (Pending, Confirmed or CheckedIn) for overlapping dates. |
 | BR-2 | A reservation can be cancelled only before check-in, that is, while it is Pending or Confirmed.|
 | BR-3| A Pending reservation that is not paid within 15 minutes is cancelled automatically.|
+| BR-4| A Confirmed reservation whose check-in day has passed without a check-in is cancelled automatically. |

@@ -18,3 +18,11 @@
 | **What I accepted** |  Grammar corrections and non-ERD enforcements.|
 | **What I rejected, and why** |  Amenity and ServiceProvider enitities, rooms.type attribute instead of capacity. |
 
+## Lab 3 — 17.12.2026
+
+| | |
+|---|---|
+| **Tool** |  Claude|
+| **What I asked** |  To correct grammatical errors, state machine logic.|
+| **What I accepted** |  Grammar corrections and state-machine corrections.|
+| **What I rejected, and why** |   |
